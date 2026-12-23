@@ -81,7 +81,7 @@ Where to find what in `public/js`: `train.js` trains and cabs, `world.js` statio
 
 ## Credits
 
-Track, stations, buildings and map: © OpenStreetMap contributors, ODbL. Traffic: Île-de-France Mobilités. Timetable fallback: Transitous. Heights: IGN. Station styles: Wikipedia. Rendering: three.js. Typeface: Hind. People: Microsoft Rocketbox avatar library, © 2020 Microsoft, MIT licence (text in `public/data/people/LICENSE.txt`).
+Track, stations, buildings and map: © OpenStreetMap contributors, ODbL. Traffic: Île-de-France Mobilités. Timetable fallback: Transitous. Heights: IGN. Station styles: French Wikipedia, article texts in `raw/wiki.json` under CC BY-SA 4.0. Rendering: three.js. Typeface: Hind, SIL Open Font License (text in `public/fonts/LICENSE.txt`). People: Microsoft Rocketbox avatar library, © 2020 Microsoft, MIT licence (text in `public/data/people/LICENSE.txt`).
 
 ## The version on claude.ai
 
