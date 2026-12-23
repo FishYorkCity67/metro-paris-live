@@ -1,0 +1,1 @@
+{"name":"metro-paris-live","private":true,"type":"module","scripts":{"start":"node server/server.mjs"},"dependencies":{"@fontsource/hind":"^5.3.1","three":"^0.180.0"}}

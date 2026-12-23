@@ -1,0 +1,13 @@
+# installed by npm install
+node_modules/
+# built by: node tools/build-artifact.mjs
+/artifact/
+# written while the server runs
+/data/
+# own keys
+.env
+.env.*
+!.env.example
+# local settings
+.claude/
+*.log
